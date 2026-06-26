@@ -1,0 +1,8 @@
+# 1. Push to GitHub
+git init && git add app.py requirements.txt README.md
+git commit -m "feat: contract review assistant"
+git remote add origin https://github.com/YOUR_USER/contract-review
+git push -u origin main
+
+# 2. Go to share.streamlit.io → New App → pick the repo
+# 3. Add secret:  ANTHROPIC_API_KEY = "sk-ant-..."
